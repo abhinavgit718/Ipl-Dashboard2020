@@ -1,0 +1,37 @@
+/* Write your CSS here */
+.latest-match {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #475569;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  max-width: 900px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.latest-left {
+  flex: 1;
+  min-width: 200px;
+}
+
+.latest-right {
+  flex: 1;
+  min-width: 200px;
+  text-align: right;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.competing-logo {
+  height: 120px;
+  width: 120px;
+  object-fit: contain;
+  margin: 10px 20px;
+}
+
